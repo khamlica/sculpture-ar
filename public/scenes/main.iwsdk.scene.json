@@ -83,6 +83,15 @@
             "asset": "suzanne",
             "castShadow": true
           }
+        },
+        {
+          "id": "bird",
+          "name": "Bird",
+          "content": {
+            "type": "asset",
+            "asset": "bird",
+            "castShadow": true
+          }
         }
       ]
     },

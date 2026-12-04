@@ -62,6 +62,7 @@ const MODELS = [
   { id: 'avocado', label: 'avocat', closed: false },
   { id: 'fish', label: 'poisson', closed: true },
   { id: 'suzanne', label: 'Suzanne', closed: false },
+  { id: 'bird', label: 'oiseau', closed: true },
 ];
 
 type DisplayMode = 'solid' | 'transparent' | 'wireframe' | 'removal' | 'reveal';
